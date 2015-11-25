@@ -110,8 +110,8 @@ Compare Version Numbers
 **Binary Search**
 First Bad Version //left 是第一个不合格的version
 
-变态题
-**Roman to Integer**
+**细节题**
+Roman to Integer
 // if(小大) -> 大-小
 // else(大小/大大/小小) -> 大+小 
         HashMap<Character, Integer> map = new HashMap<>();

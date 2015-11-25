@@ -34,20 +34,20 @@
 # Delete node
 # Reverse Linked List
 # Remove Duplicates from Sorted List
-# https://leetcode.com/problems/remove-duplicates-from-sorted-list/
+https://leetcode.com/problems/remove-duplicates-from-sorted-list/
 # Merge Two Sorted Lists
-# https://leetcode.com/problems/merge-two-sorted-lists/
+https://leetcode.com/problems/merge-two-sorted-lists/
 # Intersection of Two Linked Lists
-# https://leetcode.com/problems/intersection-of-two-linked-lists/
+https://leetcode.com/problems/intersection-of-two-linked-lists/
 # Remove Nth Node From End of List
-# https://leetcode.com/problems/remove-nth-node-from-end-of-list/
+https://leetcode.com/problems/remove-nth-node-from-end-of-list/
 # Remove Linked List Elements
-# https://leetcode.com/problems/remove-linked-list-elements/
-# Example
-# Given: 1 --> 2 --> 6 --> 3 --> 4 --> 5 --> 6, val = 6
-# Return: 1 --> 2 --> 3 --> 4 --> 5
+https://leetcode.com/problems/remove-linked-list-elements/
+Example
+Given: 1 --> 2 --> 6 --> 3 --> 4 --> 5 --> 6, val = 6
+Return: 1 --> 2 --> 3 --> 4 --> 5
 # Palindrome Linked List
-# https://leetcode.com/problems/palindrome-linked-list/
+https://leetcode.com/problems/palindrome-linked-list/
 
 **About Array**
 # Move Zeroes
@@ -82,11 +82,11 @@
 
 **About Data Structure/Design**
 # Implement Queue using Stacks
-# https://leetcode.com/problems/implement-queue-using-stacks/
+https://leetcode.com/problems/implement-queue-using-stacks/
 # Implement Stack using Queues
-# https://leetcode.com/problems/implement-stack-using-queues/
+https://leetcode.com/problems/implement-stack-using-queues/
 # Min Stack
-# https://leetcode.com/problems/min-stack/
+https://leetcode.com/problems/min-stack/
 
 **About Stack/Queue/Dequeue/TreeSet**
 # Valid Parentheses(Stack)

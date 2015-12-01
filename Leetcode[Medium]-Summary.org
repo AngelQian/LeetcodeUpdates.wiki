@@ -1,0 +1,34 @@
+*About Bit*
+Single Number 
+Single Number II
+Single Number III
+/*Integer.*toBinaryString*(i)*/
+/*Integer.*bitCount*(i)*/
+/*Integer.*highestOneBit*(i)*/
+Missing Number
+
+*About DP*
+Best Time to Buy and Sell Stock II
+Product of Array Except Self
+Unique Binary Search Trees
+
+*About Tree*
+Binary Tree Preorder Traversal
+Binary Tree Inorder Traversal
+
+*About LinkedList*
+Linked List Cycle 
+// https://leetcode.com/problems/linked-list-cycle/
+Populating Next Right Pointers in Each Node
+// https://leetcode.com/problems/populating-next-right-pointers-in-each-node/
+
+*About Binary Search*
+Search Insert Position
+
+变态：
+Integer to Roman
+// https://leetcode.com/problems/integer-to-roman/
+
+没做出来的：
+Flatten Binary Tree to Linked List
+/n //https://leetcode.com/problems/flatten-binary-tree-to-linked-list/

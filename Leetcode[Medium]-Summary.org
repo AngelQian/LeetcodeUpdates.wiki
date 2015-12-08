@@ -1,65 +1,66 @@
 *About Bit*
-Single Number 
-Single Number II
-Single Number III
-/*Integer.*toBinaryString*(i)*/
-/*Integer.*bitCount*(i)*/
-/*Integer.*highestOneBit*(i)*/
-Missing Number
-Gray Code
+* Single Number 
+* Single Number II
+* Single Number III
+* /*Integer.*toBinaryString*(i)*/
+* /*Integer.*bitCount*(i)*/
+* /*Integer.*highestOneBit*(i)*/
+* Missing Number
+* Gray Code
 
 *About DP*
-Best Time to Buy and Sell Stock II
-Product of Array Except Self
-Unique Binary Search Trees
-Minimum Path Sum
-Best Time to Buy and Sell Stock
-Unique Paths
-Maximum Subarray
+* Best Time to Buy and Sell Stock II
+* Product of Array Except Self
+* Unique Binary Search Trees
+* Minimum Path Sum
+* Best Time to Buy and Sell Stock
+* Unique Paths
+* Maximum Subarray
 
 *About Tree*
-Binary Tree Preorder Traversal
-Binary Tree Inorder Traversal
-Binary Tree Right Side View
-Sum Root to Leaf Numbers
-Kth Smallest Element in a BST
-Convert Sorted Array to Binary Search Tree
+* Binary Tree Preorder Traversal
+* Binary Tree Inorder Traversal
+* Binary Tree Right Side View
+* Sum Root to Leaf Numbers
+* Kth Smallest Element in a BST
+* Convert Sorted Array to Binary Search Tree
+* Flatten Binary Tree to Linked List
 
 *About LinkedList*
-Linked List Cycle 
-// https://leetcode.com/problems/linked-list-cycle/
-Populating Next Right Pointers in Each Node
-// https://leetcode.com/problems/populating-next-right-pointers-in-each-node/
-Linked List Cycle II
-https://leetcode.com/problems/linked-list-cycle-ii/
+* Linked List Cycle 
+ // https://leetcode.com/problems/linked-list-cycle/
+* Populating Next Right Pointers in Each Node
+ // https://leetcode.com/problems/populating-next-right-pointers-in-each-node/
+* Linked List Cycle II
+ https://leetcode.com/problems/linked-list-cycle-ii/
 
 *About Binary Search*
-Search Insert Position
-Search a 2D Matrix II
-Search a 2D Matrix
+* Search Insert Position
+* Search a 2D Matrix II
+* Search a 2D Matrix
 // row=index/col, col=index%col
-Find Minimum in Rotated Sorted Array
+* Find Minimum in Rotated Sorted Array
 
 About Array
-Remove Duplicates from Sorted Array II
-*Search in Rotated Sorted Array II
+* Remove Duplicates from Sorted Array II
+* *Search in Rotated Sorted Array II
 
 About BackTracking
-Combination Sum III
-Combinations
-Permutations
+* Combination Sum III
+* Combinations
+* Permutations
 
 About Matrix
-Set Matrix Zeroes
-Rotate Image
-Spiral Matrix II
+* Set Matrix Zeroes
+* Rotate Image
+* Spiral Matrix II
 
 About String
-Generate Parentheses
+* Generate Parentheses
 变态：
-Integer to Roman
+* Integer to Roman
 // https://leetcode.com/problems/integer-to-roman/
 
 没做出来的：
-Flatten Binary Tree to Linked List
+* Flatten Binary Tree to Linked List
 //https://leetcode.com/problems/flatten-binary-tree-to-linked-list/

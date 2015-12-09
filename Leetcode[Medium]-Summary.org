@@ -39,6 +39,8 @@
  https://leetcode.com/problems/linked-list-cycle-ii/
 Convert Sorted List to Binary Search Tree
 https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/
+Swap Nodes in Pairs
+https://leetcode.com/problems/swap-nodes-in-pairs/
 
 *About Binary Search*
 * Search Insert Position

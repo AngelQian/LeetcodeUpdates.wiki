@@ -7,6 +7,10 @@
 * /*Integer.*highestOneBit*(i)*/
 * Missing Number
 * Gray Code
+* Bitwise AND of Numbers Range
+
+About Math
+Pow(x, n)
 
 *About DP*
 * Best Time to Buy and Sell Stock II
@@ -20,6 +24,8 @@
 // list.set(index, value);
 * House Robber II
 * Unique Paths II
+* Gas Station
+* Ugly Number II
 
 *About Tree*
 * Binary Tree Preorder Traversal
@@ -29,6 +35,11 @@
 * Kth Smallest Element in a BST
 * Convert Sorted Array to Binary Search Tree
 * Flatten Binary Tree to Linked List
+* Lowest Common Ancestor of a Binary Tree
+* Construct Binary Tree from Preorder and Inorder Traversal
+* Binary Tree Zigzag Level Order Traversal
+* Count Complete Tree Nodes
+* Construct Binary Tree from Inorder and Postorder Traversal
 
 *About LinkedList*
 * Linked List Cycle 
@@ -52,11 +63,16 @@ https://leetcode.com/problems/swap-nodes-in-pairs/
 About Array
 * Remove Duplicates from Sorted Array II
 * *Search in Rotated Sorted Array II
+* 3Sum Closest
+* H-Index
+* Minimum Size Subarray Sum
 
 About BackTracking
 * Combination Sum III
+* Combination Sum II
 * Combinations
 * Permutations
+* Palindrome Partitioning
 
 About Matrix
 * Set Matrix Zeroes

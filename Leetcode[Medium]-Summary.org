@@ -96,8 +96,10 @@ About String
 * Repeated DNA Sequences
 * Longest Substring Without Repeating Characters
 * Reverse Words in a String
+
 About DFS
 * Number of Islands
+* Word Search
 
 About HashMap
 * Group Anagrams

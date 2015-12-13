@@ -26,6 +26,7 @@ Pow(x, n)
 * Unique Paths II
 * Gas Station
 * Ugly Number II
+* Maximal Square
 
 *About Tree*
 * Binary Tree Preorder Traversal
@@ -40,6 +41,9 @@ Pow(x, n)
 * Binary Tree Zigzag Level Order Traversal
 * Count Complete Tree Nodes
 * Construct Binary Tree from Inorder and Postorder Traversal
+* Path Sum II
+* Lowest Common Ancestor of a Binary Tree
+* Validate Binary Search Tree
 
 *About LinkedList*
 * Linked List Cycle 
@@ -52,6 +56,9 @@ Convert Sorted List to Binary Search Tree
 https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/
 Swap Nodes in Pairs
 https://leetcode.com/problems/swap-nodes-in-pairs/
+https://leetcode.com/problems/rotate-list/
+https://leetcode.com/problems/reorder-list/
+https://leetcode.com/problems/add-two-numbers/
 
 *About Binary Search*
 * Search Insert Position
@@ -59,6 +66,7 @@ https://leetcode.com/problems/swap-nodes-in-pairs/
 * Search a 2D Matrix
 // row=index/col, col=index%col
 * Find Minimum in Rotated Sorted Array
+* Search for a Range
 
 About Array
 * Remove Duplicates from Sorted Array II
@@ -66,6 +74,9 @@ About Array
 * 3Sum Closest
 * H-Index
 * Minimum Size Subarray Sum
+* 4Sum
+* Majority Element II
+* 3Sum
 
 About BackTracking
 * Combination Sum III
@@ -78,9 +89,28 @@ About Matrix
 * Set Matrix Zeroes
 * Rotate Image
 * Spiral Matrix II
+* Spiral Matrix
 
 About String
 * Generate Parentheses
+* Repeated DNA Sequences
+* Longest Substring Without Repeating Characters
+* Reverse Words in a String
+About DFS
+* Number of Islands
+
+About HashMap
+* Group Anagrams
+map.values()
+map.containsKey(code)
+* Two Sum
+
+About Stack, Queue, Structure
+* Evaluate Reverse Polish Notation
+* Simplify Path
+	   if(builder.length()<1)
+	       builder.append("/");
+
 变态：
 * Integer to Roman
 // https://leetcode.com/problems/integer-to-roman/
